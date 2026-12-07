@@ -1,4 +1,3 @@
-
 # ---------------   ---------------    ---------------     ---------------
 
 # Importing necessary package
@@ -58,4 +57,8 @@ Limamoulaye.ajouter_etudiant("Jean Duverne", "Maintenance des Infrastures Critiq
 Limamoulaye.ajouter_etudiant("Patrick Germaint", "Analyses Financières", 26, [12, 16.65])
 
 # Displaying all Students of this School:
+<<<<<<< HEAD
 Limamoulaye.afficher_etudiants()
+=======
+Limamoulaye.afficher_etudiants()
+>>>>>>> cbc890d89092a5275148312432101fe5c5d42eda
