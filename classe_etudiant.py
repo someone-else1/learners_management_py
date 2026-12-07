@@ -75,20 +75,20 @@ class Etudiant(Personne):
 
 
 # Test du code:
-student1 = Etudiant("Awa", 20, "BTS", "M001")
-student2 = Etudiant("Moussa", 21, "Licence 2", "M029", [10, 18.5, 7.25])
+# student1 = Etudiant("Awa", 20, "BTS", "M001")
+# student2 = Etudiant("Moussa", 21, "Licence 2", "M029", [10, 18.5, 7.25])
 
-print(f"Les notes de {student1.the_name} sont: {student1.student_grades}")
-print(f"Les notes de {student2.the_name} sont: {student2.student_grades}")
+# print(f"Les notes de {student1.the_name} sont: {student1.student_grades}")
+# print(f"Les notes de {student2.the_name} sont: {student2.student_grades}")
 
-student1.ajouter_note(17.75)
-student2.ajouter_note(14)
+# student1.ajouter_note(17.75)
+# student2.ajouter_note(14)
 
-print("Après ajout d\'une nouvelle note pour chacun: ")
+# print("Après ajout d\'une nouvelle note pour chacun: ")
 
-print(f"\t- les notes de {student1.the_name} sont: {student1.student_grades}")
-print(f"\t- les notes de {student2.the_name} sont: {student2.student_grades}")
+# print(f"\t- les notes de {student1.the_name} sont: {student1.student_grades}")
+# print(f"\t- les notes de {student2.the_name} sont: {student2.student_grades}")
 
-print(f"Calcul des moyennes de {student1.the_name} et {student2.the_name} :")
-print(f"\t- la moyenne de  {student1.the_name} est : [{student1.calculer_moyenne()}]")
-print(f"\t- la moyenne de  {student2.the_name} est : [{student2.calculer_moyenne()}]")
+# print(f"Calcul des moyennes de {student1.the_name} et {student2.the_name} :")
+# print(f"\t- la moyenne de  {student1.the_name} est : [{student1.calculer_moyenne()}]")
+# print(f"\t- la moyenne de  {student2.the_name} est : [{student2.calculer_moyenne()}]")
